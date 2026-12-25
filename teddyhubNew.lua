@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/Bloxfruitsnokey/refs/heads/main/TeddyHub_VietHoa_Violet.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=teddyhub"))()
